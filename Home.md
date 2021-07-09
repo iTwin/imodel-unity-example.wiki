@@ -2,8 +2,8 @@
 This wiki is intended to answer common questions about AR/VR and game engine interoperability for the iTwin Platform.
 
 ### Target Audience
-  * iTwin Platform customers interested in AR/VR (XR, MR, etc)
-  * Third party applications using Unity, Unreal and other game engines
+  * iTwin customers interested in AR/VR (XR, MR, etc.)
+  * iTwin Platform developers planning to using Unity, Unreal and other game engines
   * Anyone with a "meshes, materials and metadata" workflow
 
 ## AR, VR and Game Engine Options with iTwin Platform
