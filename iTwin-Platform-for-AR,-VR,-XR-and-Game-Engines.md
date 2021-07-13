@@ -3,22 +3,22 @@ This wiki is intended to answer common questions about AR/VR and game engine int
 
 ### Target Audience
   * iTwin customers interested in AR/VR (XR, MR, etc.)
-  * iTwin Platform developers planning to using Unity, Unreal and other game engines
+  * iTwin Platform developers planning to use Unity, Unreal and other game engines
   * Anyone with a "meshes, materials and metadata" workflow
 
 ## AR, VR and Game Engine Options with iTwin Platform
 
 ### Shrinkwrapped Products
-If you are interested in an off the shelf solution that does not require custom development, there are several options.
+If you are interested in an off-the-shelf solution that does not require custom development, there are several options.
 
 #### [LumenRT](https://www.bentley.com/en/products/product-line/modeling-and-visualization-software/lumenrt)
-LumenRT has robust support for iTwins. It works with desktop VR hardware (Oculus Rift, HTC Vive and SteamVR compatibile headsets).
+LumenRT has robust support for iTwins. It works with desktop VR hardware (Oculus Rift, HTC Vive and SteamVR compatible headsets).
 
 #### [vGIS](https://www.vgis.io/)
 vGIS supports iModels from iTwins. It is designed for mobile AR and Microsoft HoloLens.
 
-#### [iTwin XR](https://www.microsoft.com/en-us/p/itwinxr/9pj6x5ngjtx1)
-iTwin XR supports reality data from iTwins. It is designed for Microsoft HoloLens.
+#### [iTwinXR](https://www.microsoft.com/en-us/p/itwinxr/9pj6x5ngjtx1)
+iTwinXR supports reality data from iTwins. It is designed for Microsoft HoloLens.
 
 #### [NVIDIA Omniverse](https://developer.nvidia.com/nvidia-omniverse-platform)
 [Bentley is also developing applications with NVIDIA Omniverse](https://www.bentley.com/en/about-us/news/2021/april/12/bentley-systems-brings-infrastructure-digital-twins-to-nvidia-omniverse)
@@ -36,8 +36,8 @@ We also plan to provide GLTF export as a REST service on [developer.bentley.com]
 The [Export IFC service](https://developer.bentley.com/api-groups/synchronization/overview/) can be used to create IFC files from iModels.
 
 #### OBJ
-The iTwin.js monorepo also used to contain an open source [OBJ exporter](https://github.com/imodeljs/imodeljs/tree/release/2.17.2/test-apps/export-obj)
-but it was removed in favor of using GLTF for internal testing. Still, the old source should work and may be useful for your application.
+The iTwin.js monorepo also contained an open source [OBJ exporter](https://github.com/imodeljs/imodeljs/tree/release/2.17.2/test-apps/export-obj)
+but it was removed in favor of GLTF for internal testing. Still, the old source should work and may be helpful in your application.
 
 ### Game Engine Integrations 
 
