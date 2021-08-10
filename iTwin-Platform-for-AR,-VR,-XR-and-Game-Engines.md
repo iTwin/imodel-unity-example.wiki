@@ -35,6 +35,8 @@ We also plan to provide GLTF export as a REST service on [developer.bentley.com]
 #### IFC
 The [Export IFC service](https://developer.bentley.com/api-groups/synchronization/overview/) can be used to create IFC files from iModels.
 
+You can also use iModelHub to export IFC files from your web browser. Select "Export to IFC" on the Named Versions page for your iModel on iModelHub.
+
 #### OBJ
 The iTwin.js monorepo also contained an open source [OBJ exporter](https://github.com/imodeljs/imodeljs/tree/release/2.17.2/test-apps/export-obj)
 but it was removed in favor of GLTF for internal testing. Still, the old source should work and may be helpful in your application.
