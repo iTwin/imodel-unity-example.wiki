@@ -27,7 +27,7 @@ but we do not yet have any concrete products announced.
 ### File Exports
 
 #### GLTF
-The [iTwin.js monorepo](https://github.com/imodeljs/imodeljs) contains an open source [GLTF 2.0 exporter](https://github.com/imodeljs/imodeljs/tree/master/test-apps/export-gltf)
+The [iTwin.js monorepo](https://github.com/itwin/itwinjs-core) contains an open source [GLTF 2.0 exporter](https://github.com/itwin/itwinjs-core/tree/master/test-apps/export-gltf)
 actively used for iTwin.js development. You can either use it as-is for exporting iModels to GLTF or adopt it into your own application.
 
 We also plan to provide GLTF export as a REST service on [developer.bentley.com](https://developer.bentley.com/) in the future.
@@ -44,7 +44,7 @@ but it was removed in favor of GLTF for internal testing. Still, the old source 
 ### Game Engine Integrations 
 
 #### Unity
-We have an open source [example on GitHub](https://github.com/imodeljs/imodel-unity-example) that streams iModel data into a Unity
+We have an open source [example on GitHub](https://github.com/iTwin/imodel-unity-example) that streams iModel data into a Unity
 application at runtime. Please see its README for more information.
 
 We also recorded a [webinar on YouTube](https://www.youtube.com/watch?v=Zb5GecN-2Lg) that walks through the example.
@@ -53,11 +53,7 @@ Hatch and Infosys spoke at the [2020 iTwin Developer Conference](https://www.you
 AssetXR application starting from this example.
 
 #### Unreal Engine
-We have a [Datasmith](https://www.unrealengine.com/en-US/datasmith) exporter for iTwin iModels that is currently in private preview.
-If you're interested, please reach out to matt.gooding@bentley.com for access and more information.
-
-Our Datasmith integration was funded by an [Epic MegaGrant](https://www.unrealengine.com/en-US/megagrants) and developed with Epic's
-close collaboration. We plan to continue to work with them to develop examples and support our shared users.
+Please see [iTwin for Unreal](https://developer.bentley.com/unreal) on developer.bentley.com.
 
 ### Building Your Own Integration With iTwin.js 
 It may make the most sense to develop your own integration with iTwin.js, especially if you have an existing mesh pipeline for data
@@ -67,12 +63,12 @@ All of the integrations, exports and examples described above were developed wit
 private APIs needed to extract meshes and other information from your iTwin. If you've done any graphics or geometry programming
 in the past, you should find this API straightforward.
 
-[ExportGraphics](https://www.itwinjs.org/reference/imodeljs-backend/imodels/imodeldb/exportgraphics/) is the primary building block.
+[ExportGraphics](https://www.itwinjs.org/reference/core-backend/imodels/imodeldb/exportgraphics/) is the primary building block.
 Please refer to its documentation for more details.
 
 If you're looking to build your own iTwin exporter, the [iTwin.js GLTF exporter](#gltf) is a good example.
 
 If you're looking to build a streaming application based on a live connection to an iModel, refer to [imodel-unity-example](#unity).
 
-Please post any questions or feedback to the [iModel.js GitHub Discussions](https://github.com/imodeljs/imodeljs/discussions) page.
+Please post any questions or feedback to the [iTwin.js GitHub Discussions](https://github.com/itwin/itwinjs-core/discussions) page.
 We look forward to hearing from you!
