@@ -30,7 +30,8 @@ but we do not yet have any concrete products announced.
 The [iTwin.js monorepo](https://github.com/itwin/itwinjs-core) contains an open source [GLTF 2.0 exporter](https://github.com/itwin/itwinjs-core/tree/master/test-apps/export-gltf)
 actively used for iTwin.js development. You can either use it as-is for exporting iModels to GLTF or adopt it into your own application.
 
-We also plan to provide GLTF export as a REST service on [developer.bentley.com](https://developer.bentley.com/) in the future.
+We also plan to provide GLTF export as a REST service on [developer.bentley.com](https://developer.bentley.com/) in the near future.
+Vote and subscribe to idea https://itwinplatform.ideas.aha.io/ideas/ITWINGTM-I-18 to get updates.
 
 #### IFC
 The [Export IFC service](https://developer.bentley.com/api-groups/synchronization/overview/) can be used to create IFC files from iModels.
