@@ -21,17 +21,12 @@ vGIS supports iModels from iTwins. It is designed for mobile AR and Microsoft Ho
 iTwinXR supports reality data from iTwins. It is designed for Microsoft HoloLens.
 
 #### [NVIDIA Omniverse](https://developer.nvidia.com/nvidia-omniverse-platform)
-[Bentley is also developing applications with NVIDIA Omniverse](https://www.bentley.com/en/about-us/news/2021/april/12/bentley-systems-brings-infrastructure-digital-twins-to-nvidia-omniverse)
-but we do not yet have any concrete products announced.
+Read more about [LumenRT for NVIDIA Omniverse](https://www.bentley.com/en/products/brands/lumenrt).
 
 ### File Exports
 
 #### GLTF
-The [iTwin.js monorepo](https://github.com/itwin/itwinjs-core) contains an open source [GLTF 2.0 exporter](https://github.com/itwin/itwinjs-core/tree/master/test-apps/export-gltf)
-actively used for iTwin.js development. You can either use it as-is for exporting iModels to GLTF or adopt it into your own application.
-
-We also plan to provide GLTF export as a REST service on [developer.bentley.com](https://developer.bentley.com/) in the near future.
-Vote and subscribe to idea https://itwinplatform.ideas.aha.io/ideas/ITWINGTM-I-18 to get updates.
+Use the [Mesh Export service on developer.bentley.com](https://developer.bentley.com/apis/mesh-export/) to create GLTF 2.0 files from your iModels.
 
 #### IFC
 The [Export IFC service](https://developer.bentley.com/api-groups/synchronization/overview/) can be used to create IFC files from iModels.
