@@ -40,13 +40,7 @@ but it was removed in favor of GLTF for internal testing. Still, the old source 
 ### Game Engine Integrations 
 
 #### Unity
-We have an open source [example on GitHub](https://github.com/iTwin/imodel-unity-example) that streams iModel data into a Unity
-application at runtime. Please see its README for more information.
-
-We also recorded a [webinar on YouTube](https://www.youtube.com/watch?v=Zb5GecN-2Lg) that walks through the example.
-
-Hatch and Infosys spoke at the [2020 iTwin Developer Conference](https://www.youtube.com/watch?v=r3X1u0xAeE8) about developing their
-AssetXR application starting from this example.
+Please see [iTwin for Unity](https://developer.bentley.com/unity) on developer.bentley.com.
 
 #### Unreal Engine
 Please see [iTwin for Unreal](https://developer.bentley.com/unreal) on developer.bentley.com.
@@ -61,8 +55,6 @@ in the past, you should find this API straightforward.
 
 [ExportGraphics](https://www.itwinjs.org/reference/core-backend/imodels/imodeldb/exportgraphics/) is the primary building block.
 Please refer to its documentation for more details.
-
-If you're looking to build your own iTwin exporter, the [iTwin.js GLTF exporter](#gltf) is a good example.
 
 If you're looking to build a streaming application based on a live connection to an iModel, refer to [imodel-unity-example](#unity).
 
